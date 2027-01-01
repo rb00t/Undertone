@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleIdentifier</key><string>io.github.undertone.Undertone</string>
+	<key>CFBundleName</key><string>Undertone</string>
+	<key>CFBundleExecutable</key><string>undertone</string>
+	<key>CFBundleIconFile</key><string>Undertone</string>
+	<key>CFBundlePackageType</key><string>APPL</string>
+	<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+	<key>CFBundleShortVersionString</key><string>VERSION</string>
+	<key>CFBundleVersion</key><string>VERSION</string>
+	<key>NSHumanReadableCopyright</key><string>© 2026 Undertone contributors. MIT License.</string>
+	<key>LSMinimumSystemVersion</key><string>14.0</string>
+	<key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>
+	<key>CFBundleDocumentTypes</key>
+	<array><dict>
+		<key>CFBundleTypeName</key><string>Picture</string>
+		<key>CFBundleTypeRole</key><string>Viewer</string>
+		<key>LSHandlerRank</key><string>Alternate</string>
+		<key>LSItemContentTypes</key><array><string>public.image</string></array>
+	</dict></array>
+	<key>NSAppDataUsageDescription</key><string>Undertone changes theme settings in the apps you choose, and reads your wallpaper.</string>
+	<key>NSDesktopFolderUsageDescription</key><string>Undertone reads your wallpaper to make palettes, and puts colors in Obsidian notes folders you theme.</string>
+	<key>NSDocumentsFolderUsageDescription</key><string>Undertone reads your wallpaper to make palettes, and puts colors in Obsidian notes folders you theme.</string>
+	<key>NSDownloadsFolderUsageDescription</key><string>Undertone reads your wallpaper to make palettes, and puts colors in Obsidian notes folders you theme.</string>
+	<key>NSNetworkVolumesUsageDescription</key><string>Undertone reads your wallpaper to make palettes, and puts colors in Obsidian notes folders you theme.</string>
+	<key>NSRemovableVolumesUsageDescription</key><string>Undertone reads your wallpaper to make palettes, and puts colors in Obsidian notes folders you theme.</string>
+	<key>NSHighResolutionCapable</key><true/>
+	<key>NSPrincipalClass</key><string>NSApplication</string>
+</dict>
+</plist>

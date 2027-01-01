@@ -1,0 +1,21 @@
+[package]
+name = "undertone-macos"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+libc = "0.2"
+objc2 = "0.6"
+objc2-app-kit = "0.3"
+objc2-core-foundation = "0.3"
+objc2-core-graphics = "0.3"
+objc2-foundation = "0.3"
+objc2-image-io = "0.3"
+plist = "1"
+serde_json = "1"
+undertone-core = { path = "../core" }
+undertone-palette = { path = "../palette" }
+
+[dev-dependencies]
+tempfile = "3"

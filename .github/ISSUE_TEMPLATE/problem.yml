@@ -1,0 +1,30 @@
+name: Report a problem
+description: Something doesn't work or looks wrong
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, and what did you expect instead?
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      placeholder: "27.3"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Undertone version
+      description: Undertone menu, About Undertone
+      placeholder: "1.0"
+    validations:
+      required: true
+  - type: input
+    id: app
+    attributes:
+      label: Which app has the wrong colors, if any?

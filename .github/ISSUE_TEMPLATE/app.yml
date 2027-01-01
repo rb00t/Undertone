@@ -1,0 +1,11 @@
+name: Suggest an app or idea
+description: Another app to theme, or something that would make Undertone better
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+      description: For an app, link to how its themes work if you know.
+    validations:
+      required: true

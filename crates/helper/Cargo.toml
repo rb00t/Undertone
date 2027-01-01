@@ -1,0 +1,10 @@
+[package]
+name = "undertone-colors"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+libc = "0.2"
+objc2 = "0.6"
+objc2-foundation = "0.3"

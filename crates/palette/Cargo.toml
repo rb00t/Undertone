@@ -1,0 +1,5 @@
+[package]
+name = "undertone-palette"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
